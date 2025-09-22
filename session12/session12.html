@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter property</title>
+    <style>
+      /* css reset */
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      h2 {
+        text-align: center;
+        font-size: 3vw;
+      }
+      .main1 {
+        margin-top: 60px;
+        width: 100vw;
+        height: 350px;
+        /* background-color: aqua; */
+        display: flex;
+        justify-content: space-evenly;
+      }
+      .main2 {
+        width: 100vw;
+        height: 450px;
+        /* background-color: blueviolet; */
+        display: flex;
+        justify-content: space-evenly;
+      }
+      .image {
+        width: 250px;
+        height: 250px;
+      }
+      #image1 {
+        filter: invert(1);
+      }
+      #image2 {
+        filter: opacity(0.5);
+      }
+      #image3 {
+        filter: grayscale(100%);
+      }
+      #image4 {
+        filter: contrast(230%);
+      }
+      #image5 {
+        filter: saturate(180%);
+      }
+      #image6 {
+        filter: blur(10px);
+      }
+      #image6:hover {
+        filter: blur(1px);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Filter in CSS</h2>
+    <div class="main1">
+      <img src="flower1.jpg" alt="A flower" id="image1" class="image" />
+      <img src="flower2.jpeg" alt="A flower" id="image2" class="image" />
+      <img src="flower3.jpg" alt="A flower" id="image3" class="image" />
+    </div>
+
+    <div class="main2">
+      <img src="flower1.jpg" alt="A flower" id="image4" class="image" />
+      <img src="flower2.jpeg" alt="A flower" id="image5" class="image" />
+      <img src="flower3.jpg" alt="A flower" id="image6" class="image" />
+    </div>
+  </body>
+</html>

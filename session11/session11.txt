@@ -1,0 +1,20 @@
+position sticky
+
+border types
+* dotted
+* solid
+*dashed
+
+
+responsiveness through the vw and vh
+vw=viewport width
+vh=viewport height
+
+overflow property
+hidden
+scroll
+overflow-x
+overflow-y
+white-space property
+
+and  a bit about backdrop-filter

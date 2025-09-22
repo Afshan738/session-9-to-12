@@ -1,0 +1,11 @@
+position sticky
+box-shadow property
+
+=>filter 
+invert
+opacity
+grayscale
+contrast
+seturate
+brightness
+blur(px)
